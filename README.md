@@ -20,3 +20,8 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 ### 1. การติดตั้งไลบรารีที่จำเป็น
 ```bash
 pip install requests aiohttp
+
+<img width="1096" height="352" alt="Screenshot 2026-12-11 105205" src="https://github.com/user-attachments/assets/a2c7ea88-eedd-4035-9669-acc9afb533aa" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7bf39e5d-51cf-452b-889a-78ba1222558c" />
+
