@@ -15,11 +15,6 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 - [Asynchronous](./Asynchronous) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 2
 - [project](./project) : บรรจุไฟล์ Docker และ Flask Server ของตัวอย่างที่ 3
 
-## วิธีการทดสอบและรันโปรแกรม
-
-### 1. การติดตั้งไลบรารีที่จำเป็น
-```bash
-pip install requests aiohttp flask
 
 <img width="1096" height="352" alt="Screenshot 2026-12-11 105205" src="https://github.com/user-attachments/assets/99afcd76-ec93-4ba0-a08f-afe04d126ae4" />
 
