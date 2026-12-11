@@ -19,9 +19,9 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 
 ### 1. การติดตั้งไลบรารีที่จำเป็น
 ```bash
-pip install requests aiohttp
+pip install requests aiohttp flask
 
-<img width="1096" height="352" alt="Screenshot 2026-12-11 105205" src="https://github.com/user-attachments/assets/a2c7ea88-eedd-4035-9669-acc9afb533aa" />
+<img width="1096" height="352" alt="Screenshot 2026-12-11 105205" src="https://github.com/user-attachments/assets/99afcd76-ec93-4ba0-a08f-afe04d126ae4" />
 
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7bf39e5d-51cf-452b-889a-78ba1222558c" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-11 111530" src="https://github.com/user-attachments/assets/aefc534f-d05e-4165-bf56-6311a5848552" />
 
